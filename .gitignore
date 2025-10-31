@@ -1,0 +1,7 @@
+# ignore keys
+wallets/*/*.key
+
+# ignore .settings
+.settings/
+
+
